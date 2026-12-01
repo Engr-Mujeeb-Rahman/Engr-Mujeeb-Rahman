@@ -2,7 +2,7 @@
 
 <h1 align="center">
   <a href="#">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+and+Computer+Vision+Engineer;Building+Vision+AI+and+LLM+Agents;Over+25+AI+Projects+Shipped&center=true&size=25">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+and+Computer+Vision+Engineer;Building+Vision+AI+and+LLM+Agents;Over+25+AI+Projects+Shipped&center=true&size=25&width=700">
   </a>
 </h1>
 

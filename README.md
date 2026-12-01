@@ -2,12 +2,12 @@
 
 <h1 align="center">
   <a href="#">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=AI/ML+Engineer;Building+Intelligent+Agents;Python+Developer&center=true&size=25">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+%26+Computer+Vision+Engineer;Building+Vision+AI+%26+LLM+Agents;25%2B+AI+Projects+Shipped&center=true&size=25">
   </a>
 </h1>
 
 <h1 align="center">Hi 👋, I'm Muhammad Mujeeb Ur Rahman</h1>
-<h3 align="center">AI/ML Engineer | Intelligent Agents & Machine Learning Systems | Python | Data Science</h3>
+<h3 align="center">AI & Computer Vision Engineer @ Zentify Systems | Vision AI, LLM Agents & RAG | Python, PyTorch, OpenCV, LangChain</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Engr-Mujeeb-Rahman&label=Profile%20views&color=0e75b6&style=flat" alt="Engr-Mujeeb-Rahman" /> </p>
 
@@ -19,14 +19,14 @@
 <img align="right" alt="Coding" width="200" src="https://steamuserimages-a.akamaihd.net/ugc/1631947648964785474/81CBA15178466DD47195A239232202E78987B714/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" />
 
 <P>
-I’m a Software Engineer and AI/ML Engineer focused on building intelligent agents and data-driven systems using Python. 
-I develop machine learning models, recommendation systems, and AI-powered applications that solve real-world problems. 
-My work includes data analysis, model development, and deploying ML solutions using tools like Streamlit.
+I'm an AI & Computer Vision Engineer at Zentify Systems, building computer vision solutions for enterprise clients in Saudi Arabia. 
+Beyond vision, I build LLM agents and RAG systems that automate real work, from a RAG assistant that cut document search time by ~80% to an AI agent that automated ~70% of a content workflow. 
+I've shipped 25+ AI projects and take models from notebook to deployment with FastAPI, Docker and Streamlit.
 </P>
 
-- 🔭 Currently working on: Building intelligent agents and AI-powered applications
+- 🔭 Currently working on: Computer vision solutions at Zentify Systems, plus LLM agents and RAG pipelines
 
-- 💬 Ask me about: Python, Machine Learning, AI Agents, Data Analysis
+- 💬 Ask me about: Computer Vision, Deep Learning, LLM Agents, RAG, Python
 
 - 📫 Reach me at: mujeebbadwan1155@gmail.com
 
@@ -34,14 +34,14 @@ My work includes data analysis, model development, and deploying ML solutions us
 
 ## 🚀 Featured Projects
 
-- 🔹 Recommendation Systems  
-  Machine learning-based systems for personalized recommendations  
+- 🔹 CNN Emotion Detection  
+  Real-time facial emotion recognition with 92% accuracy on FER2013 (TensorFlow, Keras, OpenCV)  
 
-- 🔹 AI Agent  
-  Intelligent agents for automation and decision-making  
+- 🔹 RAG Assistant System  
+  Document Q&A assistant that cut search time by ~80% (LangChain, ChromaDB, OpenAI, Streamlit)  
 
-- 🔹 Data Analysis Projects  
-  Performed EDA and built insights from real-world datasets  
+- 🔹 Blog Writing AI Agent  
+  Autonomous content agent that automated ~70% of a blogging workflow (LangChain, GPT-4, n8n, Notion API)  
 
 ---
 
